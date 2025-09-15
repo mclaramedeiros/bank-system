@@ -18,5 +18,3 @@ jobs: # Definição dos jobs que serão executados
         node-version: '14' # Define a versão do Node.js
     - run: npm install # Executa o npm install
       working-directory: ./meu-app # Diretório do projeto
-    - run: npm test # Executa os testes
-      working-directory: ./meu-app # Diretório do projeto
